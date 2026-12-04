@@ -1,0 +1,19 @@
+
+===== PLoS criterion check: 03-Dec-2026 23:18:48 =====
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 10 workers.
+HVA CS vs gain, CI=90%: helper "\rho=0.69 [0.25, 0.94], p(L/2/R)=[0.990, 0.018, 0.010]" -> match=1
+HVA CS vs gain, CI=95%: helper "\rho=0.69 [0.13, 0.98], p(L/2/R)=[0.990, 0.018, 0.010]" -> match=1
+VMA CS vs gain, CI=90%: helper "\rho=0.06 [-0.47, 0.52], p(L/2/R)=[0.549, 0.907, 0.456]" -> match=1
+VMA CS vs gain, CI=95%: helper "\rho=0.06 [-0.58, 0.59], p(L/2/R)=[0.549, 0.907, 0.456]" -> match=1
+crit_corrAsymStats reproduces fxn_drawCorrAsym.
+Analysis 2 (c_{SDT}) done: /Users/shutianxue/GitHubMacbook/PF_RC/PLoS_criterion/Figures/PLoS_crit2_corr+corrAsym_cSDT.png
+Analysis 2 (c_{NOM}) done: /Users/shutianxue/GitHubMacbook/PF_RC/PLoS_criterion/Figures/PLoS_crit2_corr+corrAsym_cNOM.png
+Analysis 2 done.
+HVA orientation gain         zero-order rho=0.69 [0.25, 0.94] p=0.010 | partial rho=0.71 [0.24, 0.94] p=0.008 (one-tailed (positive), 90% CI)
+HVA additive internal noise  zero-order rho=-0.63 [-0.96, 0.05] p=0.036 | partial rho=-0.78 [-0.97, -0.29] p=0.006 (two-tailed, 95% CI)
+VMA orientation gain         zero-order rho=0.06 [-0.47, 0.52] p=0.456 | partial rho=-0.00 [-0.58, 0.51] p=0.557 (one-tailed (positive), 90% CI)
+VMA additive internal noise  zero-order rho=-0.03 [-0.73, 0.63] p=0.904 | partial rho=0.02 [-0.72, 0.70] p=0.891 (two-tailed, 95% CI)
+Analysis 3 done.
+Wrote 152 rows to /Users/shutianxue/GitHubMacbook/PF_RC/PLoS_criterion/Outputs/PLoS_crit_summary.csv
+===== Done: 03-Dec-2026 23:20:29 =====

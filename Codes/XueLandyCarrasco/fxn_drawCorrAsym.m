@@ -337,7 +337,7 @@ switch flag_UseRUseRho
 end
 
 xabs = gca;
-text(xabs, 0.05, 0.02, str_print, ...
+hText = text(xabs, 0.05, 0.02, str_print, ...
     'Units', 'normalized', ...
     'HorizontalAlignment', 'left', ...
     'VerticalAlignment', 'bottom', ...
@@ -347,6 +347,22 @@ text(xabs, 0.05, 0.02, str_print, ...
     'Color', 'k', ...
     'Interpreter', 'latex', ...
     'Clipping', 'off');
+
+% The stats box has a white background, so it must not sit on top of data:
+% store what to keep clear and let fxn_placeStatsText pick a free corner.
+% Callers that resize the axes afterwards should call fxn_placeStatsText(fig)
+% again before exporting (saveAndCloseFigure in SX_analysis5_NOM_trialWise.m does).
+ptsBar = zeros(0, 2);
+if flag_plotIdvdCI == 1
+    nSamp = 15; tt = linspace(0, 1, nSamp)';
+    for iS = 1:numel(X_med)
+        xs = X_med(iS) - X_sem_neg68(iS) + tt * (X_sem_neg68(iS) + X_sem_pos68(iS));
+        ys = Y_med(iS) - Y_sem_neg68(iS) + tt * (Y_sem_neg68(iS) + Y_sem_pos68(iS));
+        ptsBar = [ptsBar; xs, repmat(Y_med(iS), nSamp, 1); repmat(X_med(iS), nSamp, 1), ys]; %#ok<AGROW>
+    end
+end
+set(hText, 'Tag', 'statsCorrAsym', 'UserData', struct('mk', [X_med(:), Y_med(:); groupAveX_med, groupAveY_med], 'bar', ptsBar));
+fxn_placeStatsText(xabs);
 
 end
 

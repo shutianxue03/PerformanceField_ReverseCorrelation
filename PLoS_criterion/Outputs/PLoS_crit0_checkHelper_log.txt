@@ -1,0 +1,4 @@
+HVA CS vs gain, CI=90%: helper "\rho=0.69 [0.25, 0.94], p(L/2/R)=[0.990, 0.018, 0.010]" -> match=1
+HVA CS vs gain, CI=95%: helper "\rho=0.69 [0.13, 0.98], p(L/2/R)=[0.990, 0.018, 0.010]" -> match=1
+VMA CS vs gain, CI=90%: helper "\rho=0.06 [-0.47, 0.52], p(L/2/R)=[0.549, 0.907, 0.456]" -> match=1
+VMA CS vs gain, CI=95%: helper "\rho=0.06 [-0.58, 0.59], p(L/2/R)=[0.549, 0.907, 0.456]" -> match=1

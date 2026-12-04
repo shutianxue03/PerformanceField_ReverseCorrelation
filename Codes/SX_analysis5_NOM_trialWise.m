@@ -3425,6 +3425,10 @@ if numel(axList) == 1
     ax.Units = oldUnits;
 end
 
+% Re-place fxn_drawCorrAsym's stats box now that the final axes size is set,
+% so it does not hide observers (no-op for figures without one).
+fxn_placeStatsText(figHandle);
+
 try
     exportgraphics(figHandle, outName, 'Resolution', 300);
 catch
